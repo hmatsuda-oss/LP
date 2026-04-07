@@ -1,0 +1,199 @@
+/* ===========================
+   SF6 LP — Responsive Styles
+   =========================== */
+
+/* -------- Tablet (768px - 1199px) -------- */
+@media (max-width: 1199px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .characters-grid {
+    gap: 1rem;
+  }
+
+  .modern-controls-grid {
+    gap: 2rem;
+  }
+}
+
+/* -------- Tablet (768px - 1024px) -------- */
+@media (max-width: 1024px) {
+  section {
+    padding: 5rem 0;
+  }
+
+  .modern-controls-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modern-diagram {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison-diagram {
+    display: none;
+  }
+
+  .pro-testimonials {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* -------- Mobile (< 768px) -------- */
+@media (max-width: 767px) {
+  section {
+    padding: 4rem 0;
+  }
+
+  .container {
+    padding: 0 1.25rem;
+  }
+
+  /* Nav */
+  .nav-links,
+  .nav-cta {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero-ctas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+    max-width: 320px;
+    justify-content: center;
+  }
+
+  /* Modern controls */
+  .modern-features {
+    gap: 0.75rem;
+  }
+
+  .feature-card {
+    padding: 1rem 1.25rem;
+  }
+
+  /* Characters */
+  .characters-grid {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    margin: 0 auto var(--space-md);
+  }
+
+  .character-img-wrap {
+    aspect-ratio: 4 / 3;
+  }
+
+  .character-img-wrap img {
+    object-position: top center;
+  }
+
+  /* Player testimonials — horizontal scroll */
+  .player-testimonials {
+    grid-template-columns: repeat(3, 280px);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 1rem;
+    gap: 1rem;
+  }
+
+  .player-testimonials::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  .player-testimonials::-webkit-scrollbar-track {
+    background: var(--color-bg-card);
+    border-radius: 2px;
+  }
+
+  .player-testimonials::-webkit-scrollbar-thumb {
+    background: var(--color-accent-blue);
+    border-radius: 2px;
+  }
+
+  .testimonial-card {
+    scroll-snap-align: start;
+    flex-shrink: 0;
+  }
+
+  /* Pro testimonials */
+  .pro-testimonial-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Pricing */
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  /* Tabs */
+  .tab-buttons {
+    gap: 0.5rem;
+  }
+
+  .tab-btn {
+    padding: 0.65rem 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  /* Comparison table */
+  .comparison-table th,
+  .comparison-table td {
+    padding: 0.65rem 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  /* Footer */
+  .footer-top {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .footer-disclaimer {
+    text-align: left;
+  }
+
+  /* Modal */
+  .modal-overlay {
+    padding: 1rem;
+  }
+
+  .modal-close {
+    top: -2.5rem;
+    font-size: 1.4rem;
+  }
+}
+
+/* -------- Very small screens (< 375px) -------- */
+@media (max-width: 374px) {
+  .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .player-testimonials {
+    grid-template-columns: repeat(3, 260px);
+  }
+}

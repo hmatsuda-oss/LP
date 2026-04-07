@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ストリートファイター6 — 誰でも今日から楽しめる格闘ゲーム。モダン操作で始めよう。無料体験あり。" />
+  <title>Street Fighter 6 — 新世代の格闘ゲーム</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ==========================================
+       NAVIGATION
+       ========================================== -->
+  <nav id="navbar" aria-label="メインナビゲーション">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Street Fighter 6 トップへ">
+        <span>STREET FIGHTER 6</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#modern-controls">モダン操作</a></li>
+        <li><a href="#control-comparison">操作タイプ</a></li>
+        <li><a href="#characters">キャラクター</a></li>
+        <li><a href="#testimonials">プレイヤーの声</a></li>
+        <li><a href="#pricing">プラン</a></li>
+      </ul>
+
+      <a href="#pricing" class="btn btn-primary nav-cta">無料で試す</a>
+
+      <button class="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav-overlay" role="dialog" aria-label="モバイルメニュー">
+    <button class="nav-overlay-close" aria-label="メニューを閉じる">✕</button>
+    <a href="#modern-controls">モダン操作</a>
+    <a href="#control-comparison">操作タイプ</a>
+    <a href="#characters">キャラクター</a>
+    <a href="#testimonials">プレイヤーの声</a>
+    <a href="#pricing">プラン</a>
+    <a href="#pricing" class="btn btn-primary">無料で試す</a>
+  </div>
+
+
+  <!-- ==========================================
+       HERO
+       ========================================== -->
+  <section id="hero">
+    <div class="hero-bg" role="img" aria-label="Street Fighter 6 キーアート"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">NEW PLAYERS WELCOME</div>
+
+      <h1>
+        キミの闘いが、<br /><span>ここから始まる。</span>
+      </h1>
+
+      <p>
+        ストリートファイター6は、誰でも今日から楽しめる格闘ゲーム。<br />
+        複雑なコマンドは不要。モダン操作でボタンひとつから始めよう。
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#pricing" class="btn btn-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="18" height="18"><path d="M6.3 2.841A1.5 1.5 0 004 4.11v11.78a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/></svg>
+          無料で体験する
+        </a>
+        <button class="btn btn-secondary" data-video="QX2lu0zlSXk" aria-label="公式トレーラーを見る">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          トレーラーを見る
+        </button>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>SCROLL</span>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       MODERN CONTROLS FEATURE
+       ========================================== -->
+  <section id="modern-controls">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <div class="section-label">MODERN CONTROLS</div>
+        <h2>ボタンひとつで、必殺技。</h2>
+        <p>モダン操作なら、戦略に集中できる。コマンド暗記はもう不要。</p>
+      </div>
+
+      <div class="modern-controls-grid">
+        <div class="modern-diagram" data-animate>
+          <!-- Diagram fallback (no image required) -->
+          <div style="background:var(--color-bg-card); border-radius:12px; padding:2.5rem; text-align:center; display:flex; flex-direction:column; align-items:center; gap:1.25rem; border:1px solid var(--color-border);">
+            <div style="font-size:4rem;">🎮</div>
+            <div style="font-family:var(--font-heading); font-size:1.4rem; color:var(--color-accent-blue); letter-spacing:0.05em;">モダン操作 — 4ボタン</div>
+            <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+              <div style="background:rgba(26,159,255,0.15); border:2px solid var(--color-accent-blue); border-radius:50%; width:64px; height:64px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem; color:var(--color-accent-blue);">弱</div>
+              <div style="background:rgba(26,159,255,0.15); border:2px solid var(--color-accent-blue); border-radius:50%; width:64px; height:64px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem; color:var(--color-accent-blue);">中</div>
+              <div style="background:rgba(26,159,255,0.15); border:2px solid var(--color-accent-blue); border-radius:50%; width:64px; height:64px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem; color:var(--color-accent-blue);">強</div>
+              <div style="background:rgba(255,107,43,0.15); border:2px solid var(--color-accent-orange); border-radius:50%; width:64px; height:64px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem; color:var(--color-accent-orange);">SP</div>
+            </div>
+            <div style="background:rgba(26,159,255,0.08); border:1px solid rgba(26,159,255,0.25); border-radius:8px; padding:0.75rem 1.25rem; color:var(--color-text-secondary); font-size:0.9rem;">
+              ← 方向 + SP ボタン → <strong style="color:var(--color-accent-blue);">ハドウケン発動！</strong>
+            </div>
+          </div>
+          <p class="modern-diagram-caption">方向 + SPボタン1回でハドウケン。それだけ。</p>
+        </div>
+
+        <div class="modern-features" data-animate data-animate-delay="2">
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <div>
+              <h3>ワンボタン必殺技</h3>
+              <p>すべての必殺技が「方向 + ボタン1つ」で発動。波動拳も昇龍拳も、コマンド不要。</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🔥</div>
+            <div>
+              <h3>アシストコンボ</h3>
+              <p>アシスト + 攻撃ボタンを押し続けるだけで、スタイリッシュなコンボが自動でつながる。</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">💥</div>
+            <div>
+              <h3>簡単超必殺技</h3>
+              <p>強攻撃 + SPボタン同時押しで超必殺技が発動。最大の見せ場を誰でも決められる。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inline demo video -->
+      <div class="modern-video-wrap" data-animate>
+        <div class="video-placeholder" data-video-id="CnN0TiMQKYU" role="button" tabindex="0" aria-label="モダン操作デモ動画を再生">
+          <div class="play-btn" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <span class="video-label">モダン操作デモを見る</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       MODERN vs CLASSIC COMPARISON
+       ========================================== -->
+  <section id="control-comparison">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <div class="section-label">CHOOSE YOUR STYLE</div>
+        <h2>自分のスタイルを選ぼう</h2>
+        <p>どちらの操作タイプでも、いつでも自由に切り替えられます。</p>
+      </div>
+
+      <!-- Tab buttons -->
+      <div class="tab-buttons" role="tablist" aria-label="操作タイプ選択">
+        <button class="tab-btn" data-tab="modern" role="tab" aria-selected="true">MODERN</button>
+        <button class="tab-btn" data-tab="classic" role="tab" aria-selected="false">CLASSIC</button>
+      </div>
+
+      <!-- MODERN tab panel -->
+      <div class="tab-panel" data-tab="modern" role="tabpanel">
+        <div class="comparison-grid">
+          <div class="comparison-diagram" aria-hidden="true">
+            <div style="background:var(--color-bg-card); border-radius:12px; padding:2rem; text-align:center; display:flex; flex-direction:column; align-items:center; gap:1rem; border:1px solid rgba(26,159,255,0.3);">
+              <div style="font-family:var(--font-heading); font-size:1.1rem; color:var(--color-accent-blue); letter-spacing:0.1em;">MODERN — 4ボタン</div>
+              <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:0.75rem; width:100%; max-width:200px;">
+                <div style="background:rgba(26,159,255,0.15); border:2px solid var(--color-accent-blue); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.8rem; color:var(--color-accent-blue);">弱</div>
+                <div style="background:rgba(26,159,255,0.15); border:2px solid var(--color-accent-blue); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.8rem; color:var(--color-accent-blue);">中</div>
+                <div style="background:rgba(26,159,255,0.15); border:2px solid var(--color-accent-blue); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.8rem; color:var(--color-accent-blue);">強</div>
+                <div style="background:rgba(255,107,43,0.15); border:2px solid var(--color-accent-orange); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.8rem; color:var(--color-accent-orange);">SP</div>
+              </div>
+              <div style="color:var(--color-text-secondary); font-size:0.8rem;">シンプル4ボタン設計</div>
+            </div>
+          </div>
+          <div>
+            <table class="comparison-table" aria-label="モダン操作の詳細">
+              <thead>
+                <tr>
+                  <th>項目</th>
+                  <th>モダン操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="highlight-modern"><td>ボタン数</td><td>4ボタン（弱・中・強・SP）</td></tr>
+                <tr class="highlight-modern"><td>必殺技入力</td><td>方向 + ボタン1つ</td></tr>
+                <tr class="highlight-modern"><td>コンボ</td><td>アシストコンボ対応</td></tr>
+                <tr class="highlight-modern"><td>超必殺技</td><td>強 + SP ショートカット</td></tr>
+                <tr><td>ダメージ</td><td>簡易入力は約80%</td></tr>
+                <tr><td>使える技</td><td>キャラ毎の厳選セット</td></tr>
+                <tr class="highlight-modern"><td>向いている人</td><td>初心者・カジュアル層</td></tr>
+              </tbody>
+            </table>
+
+            <div class="comparison-callout">
+              <span>💡</span>
+              <p>モダンで始めて、慣れたらいつでもクラシックに変更可能。進捗はそのまま引き継げます。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CLASSIC tab panel -->
+      <div class="tab-panel" data-tab="classic" role="tabpanel">
+        <div class="comparison-grid">
+          <div class="comparison-diagram" aria-hidden="true">
+            <div style="background:var(--color-bg-card); border-radius:12px; padding:2rem; text-align:center; display:flex; flex-direction:column; align-items:center; gap:1rem; border:1px solid rgba(255,107,43,0.3);">
+              <div style="font-family:var(--font-heading); font-size:1.1rem; color:var(--color-accent-orange); letter-spacing:0.1em;">CLASSIC — 6ボタン</div>
+              <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:0.75rem; width:100%; max-width:240px;">
+                <div style="background:rgba(255,107,43,0.15); border:2px solid var(--color-accent-orange); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.75rem; color:var(--color-accent-orange);">LP</div>
+                <div style="background:rgba(255,107,43,0.15); border:2px solid var(--color-accent-orange); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.75rem; color:var(--color-accent-orange);">MP</div>
+                <div style="background:rgba(255,107,43,0.15); border:2px solid var(--color-accent-orange); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.75rem; color:var(--color-accent-orange);">HP</div>
+                <div style="background:rgba(255,107,43,0.15); border:2px solid var(--color-accent-orange); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.75rem; color:var(--color-accent-orange);">LK</div>
+                <div style="background:rgba(255,107,43,0.15); border:2px solid var(--color-accent-orange); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.75rem; color:var(--color-accent-orange);">MK</div>
+                <div style="background:rgba(255,107,43,0.15); border:2px solid var(--color-accent-orange); border-radius:50%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.75rem; color:var(--color-accent-orange);">HK</div>
+              </div>
+              <div style="color:var(--color-text-secondary); font-size:0.8rem;">フル6ボタン — 全技対応</div>
+            </div>
+          </div>
+          <div>
+            <table class="comparison-table" aria-label="クラシック操作の詳細">
+              <thead>
+                <tr>
+                  <th>項目</th>
+                  <th>クラシック操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="highlight-classic"><td>ボタン数</td><td>6ボタン（LP・MP・HP・LK・MK・HK）</td></tr>
+                <tr class="highlight-classic"><td>必殺技入力</td><td>コマンド入力（波動拳・昇龍拳等）</td></tr>
+                <tr class="highlight-classic"><td>コンボ</td><td>手動入力、自由度高い</td></tr>
+                <tr class="highlight-classic"><td>超必殺技</td><td>コマンド入力必須</td></tr>
+                <tr><td>ダメージ</td><td>100% フルダメージ</td></tr>
+                <tr class="highlight-classic"><td>使える技</td><td>全技使用可能</td></tr>
+                <tr class="highlight-classic"><td>向いている人</td><td>競技志向・上級者</td></tr>
+              </tbody>
+            </table>
+
+            <div class="comparison-callout">
+              <span>🏆</span>
+              <p>クラシックはすべての技と最大火力を使えます。モダンから移行したプレイヤーも多数活躍中。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       TOP 3 CHARACTERS
+       ========================================== -->
+  <section id="characters">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <div class="section-label">POPULAR FIGHTERS</div>
+        <h2>人気キャラクターTOP 3</h2>
+        <p>使用率データをもとに選んだ、新規プレイヤーにもおすすめのファイターたち。</p>
+      </div>
+
+      <div class="characters-grid">
+
+        <!-- Ken -->
+        <article class="character-card" data-animate data-animate-delay="1">
+          <div class="character-img-wrap">
+            <img
+              src="images/ken.webp"
+              alt="ケン — ストリートファイター6"
+              loading="lazy"
+              onerror="this.src=''; this.style.display='none'; this.parentElement.style.background='linear-gradient(180deg,#2a1a0a 0%,#0a0a20 100%)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:8rem;\'>🥊</div>')"
+            />
+            <div class="character-rank">#1 使用率</div>
+          </div>
+          <div class="character-body">
+            <div class="character-name">KEN</div>
+            <div class="character-style-tag">攻撃的ラッシュダウン</div>
+            <div class="character-difficulty">
+              <span>難易度</span>
+              <div class="stars" aria-label="難易度3/5">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star empty">★</span>
+                <span class="star empty">★</span>
+              </div>
+            </div>
+            <p class="character-desc">
+              SF6で最も選ばれるファイター。攻め続けたいプレイヤーに最適。
+              モダン操作なら、あの昇龍拳もワンボタンで決まる。
+            </p>
+          </div>
+          <div class="character-card-footer">
+            <button class="btn btn-outline-blue btn-sm"
+              data-video="E2MKAxxtoiw"
+              aria-label="ケンの紹介動画を見る">
+              ▶ 紹介動画を見る
+            </button>
+          </div>
+        </article>
+
+        <!-- Ryu -->
+        <article class="character-card" data-animate data-animate-delay="2">
+          <div class="character-img-wrap">
+            <img
+              src="images/ryu.webp"
+              alt="リュウ — ストリートファイター6"
+              loading="lazy"
+              onerror="this.src=''; this.style.display='none'; this.parentElement.style.background='linear-gradient(180deg,#1a1a2a 0%,#0a0a20 100%)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:8rem;\'>🥋</div>')"
+            />
+            <div class="character-rank">#2 使用率</div>
+          </div>
+          <div class="character-body">
+            <div class="character-name">RYU</div>
+            <div class="character-style-tag">バランス型オールラウンダー</div>
+            <div class="character-difficulty">
+              <span>難易度</span>
+              <div class="stars" aria-label="難易度2/5">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star empty">★</span>
+                <span class="star empty">★</span>
+                <span class="star empty">★</span>
+              </div>
+            </div>
+            <p class="character-desc">
+              30年以上愛される伝説の格闘家。バランスの取れた技で、
+              格ゲーのすべての基本が自然と身につく、究極の入門キャラ。
+            </p>
+          </div>
+          <div class="character-card-footer">
+            <button class="btn btn-outline-blue btn-sm"
+              data-video="WH-EUYUrKwE"
+              aria-label="リュウの紹介動画を見る">
+              ▶ 紹介動画を見る
+            </button>
+          </div>
+        </article>
+
+        <!-- Luke -->
+        <article class="character-card" data-animate data-animate-delay="3">
+          <div class="character-img-wrap">
+            <img
+              src="images/luke.webp"
+              alt="ルーク — ストリートファイター6"
+              loading="lazy"
+              onerror="this.src=''; this.style.display='none'; this.parentElement.style.background='linear-gradient(180deg,#0a1a2a 0%,#0a0a20 100%)'; this.parentElement.insertAdjacentHTML('beforeend','<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:8rem;\'>👊</div>')"
+            />
+            <div class="character-rank">#3 使用率</div>
+          </div>
+          <div class="character-body">
+            <div class="character-name">LUKE</div>
+            <div class="character-style-tag">万能ストライカー</div>
+            <div class="character-difficulty">
+              <span>難易度</span>
+              <div class="stars" aria-label="難易度2/5">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star empty">★</span>
+                <span class="star empty">★</span>
+                <span class="star empty">★</span>
+              </div>
+            </div>
+            <p class="character-desc">
+              ワールドツアーモードで最初に出会うSF6の顔。
+              Capcomが初心者向けに設計した素直な技構成で、SF6入門に最適。
+            </p>
+          </div>
+          <div class="character-card-footer">
+            <button class="btn btn-outline-blue btn-sm"
+              data-video="-aHVucd-7do"
+              aria-label="ルークの紹介動画を見る">
+              ▶ 紹介動画を見る
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="characters-more" data-animate>
+        <a
+          href="https://www.streetfighter.com/6/en-us/character"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-more-chars"
+          aria-label="全キャラクター一覧（公式サイト）を見る"
+        >
+          他にも22人以上のキャラクターが！
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       TESTIMONIALS
+       ========================================== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <div class="section-label">COMMUNITY VOICES</div>
+        <h2>プレイヤーの声</h2>
+      </div>
+
+      <!-- Player testimonials -->
+      <p class="testimonials-section-label">一般プレイヤー</p>
+      <div class="player-testimonials">
+
+        <div class="testimonial-card" data-animate data-animate-delay="1">
+          <div class="quote-mark">"</div>
+          <blockquote>
+            格ゲーは自分には無理だと思ってた。でもモダン操作で始めたら、
+            1時間でコンボが出せるようになってた。こんなに楽しいとは思わなかった。
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">T</div>
+            <div class="author-info">
+              <div class="name">たろう</div>
+              <div class="meta">
+                200時間プレイ
+                <span class="rank-badge">ゴールド</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-animate data-animate-delay="2">
+          <div class="quote-mark">"</div>
+          <blockquote>
+            モダンで始めて1ヶ月後にクラシックに移行した。
+            スムーズに移れたのは、モダンで間合いやタイミングの基礎が
+            自然に身についていたから。
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">H</div>
+            <div class="author-info">
+              <div class="name">はるか</div>
+              <div class="meta">
+                500時間プレイ
+                <span class="rank-badge">ダイヤモンド</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-animate data-animate-delay="3">
+          <div class="quote-mark">"</div>
+          <blockquote>
+            ワールドツアーモードでキャラに愛着が湧いて、
+            気づいたらランクマッチにハマってた。
+            ストーリーから入れるのが良い。
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">K</div>
+            <div class="author-info">
+              <div class="name">けんじ</div>
+              <div class="meta">
+                150時間プレイ
+                <span class="rank-badge">シルバー</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pro testimonials -->
+      <p class="testimonials-section-label" style="margin-top: 4rem;">プロプレイヤー</p>
+      <div class="pro-testimonials">
+
+        <div class="pro-testimonial-card" data-animate data-animate-delay="1">
+          <div class="pro-avatar" aria-hidden="true">P</div>
+          <div class="pro-content">
+            <blockquote>
+              "SF6は史上最もアクセスしやすいストリートファイターだ。
+              でも深みは間違いなくある。モダン操作は本物の入口だよ。"
+            </blockquote>
+            <div class="pro-name">PRO PLAYER A</div>
+            <div class="pro-title">EVO 2024 Top 8</div>
+          </div>
+        </div>
+
+        <div class="pro-testimonial-card" data-animate data-animate-delay="2">
+          <div class="pro-avatar" aria-hidden="true">P</div>
+          <div class="pro-content">
+            <blockquote>
+              "格ゲーを始めたいと相談されたら、全員にSF6を勧める。
+              トレーニングツールとモダン操作の組み合わせが最強。"
+            </blockquote>
+            <div class="pro-name">PRO PLAYER B</div>
+            <div class="pro-title">Capcom Pro Tour ファイナリスト</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       PRICING
+       ========================================== -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <div class="section-label">GET STARTED</div>
+        <h2>さあ、闘いを始めよう。</h2>
+        <p>まずは無料体験から。気に入ったら自分に合ったプランを選ぼう。</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Free Trial -->
+        <div class="pricing-card free-card" data-animate data-animate-delay="1">
+          <div class="pricing-badge badge-free">FREE</div>
+          <div class="pricing-name">無料体験版</div>
+          <div class="pricing-price"><span class="free-label">無料</span></div>
+          <div class="pricing-desc">クレジットカード不要。今すぐダウンロードして全ロスターを試せる。</div>
+          <ul class="pricing-features">
+            <li>全キャラクターを使用可能</li>
+            <li>オンライン対戦プレイ</li>
+            <li>トレーニングモード</li>
+            <li>時間制限あり</li>
+          </ul>
+          <div class="pricing-cta">
+            <a
+              href="https://www.streetfighter.com/6/en-us/product"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              style="background: linear-gradient(135deg, #00c896 0%, #008f6e 100%);"
+            >
+              無料体験をダウンロード
+            </a>
+          </div>
+        </div>
+
+        <!-- Standard -->
+        <div class="pricing-card" data-animate data-animate-delay="2">
+          <div class="pricing-badge badge-popular">STANDARD</div>
+          <div class="pricing-name">スタンダード版</div>
+          <div class="pricing-price"><span class="currency">¥</span>4,990</div>
+          <div class="pricing-desc">基本ゲームのすべてを楽しめる完全版。</div>
+          <ul class="pricing-features">
+            <li>基本ゲーム全コンテンツ</li>
+            <li>全ベースロスター（18体）</li>
+            <li>ワールドツアーモード</li>
+            <li>オンライン対戦（無制限）</li>
+            <li>バトルハブ</li>
+          </ul>
+          <div class="pricing-cta">
+            <a
+              href="https://www.streetfighter.com/6/en-us/product"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              購入する
+            </a>
+          </div>
+        </div>
+
+        <!-- Deluxe -->
+        <div class="pricing-card" data-animate data-animate-delay="3">
+          <div class="pricing-badge badge-popular">DELUXE</div>
+          <div class="pricing-name">デラックス版</div>
+          <div class="pricing-price"><span class="currency">¥</span>6,990</div>
+          <div class="pricing-desc">DLCキャラクターも楽しみたい方に。</div>
+          <ul class="pricing-features">
+            <li>スタンダード版の全内容</li>
+            <li>Year 1 キャラクターパス</li>
+            <li>DLC追加キャラ4体</li>
+            <li>コスチューム特典</li>
+          </ul>
+          <div class="pricing-cta">
+            <a
+              href="https://www.streetfighter.com/6/en-us/product"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              購入する
+            </a>
+          </div>
+        </div>
+
+        <!-- Ultimate -->
+        <div class="pricing-card best-value" data-animate data-animate-delay="4">
+          <div class="pricing-badge badge-value">BEST VALUE</div>
+          <div class="pricing-name">アルティメット版</div>
+          <div class="pricing-price"><span class="currency">¥</span>8,990</div>
+          <div class="pricing-desc">すべてのコンテンツを一括入手。最高のSF6体験を。</div>
+          <ul class="pricing-features">
+            <li>デラックス版の全内容</li>
+            <li>Year 1 アルティメットパス</li>
+            <li>追加コスチューム多数</li>
+            <li>追加ステージ</li>
+            <li>Drive Tickets（課金通貨）</li>
+          </ul>
+          <div class="pricing-cta">
+            <a
+              href="https://www.streetfighter.com/6/en-us/product"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-orange"
+            >
+              購入する
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Platform icons -->
+      <div class="platform-icons" data-animate>
+        <span class="platform-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8.984 2.596v16.554L12 20.547l3.016-1.397V2.596L12 1.453zm2.032 1.682l1.969-.915v12.928l-1.969.914V4.278zM20.76 7.27l-5.744 5.708 5.744 5.685v-11.393zm-17.52 0v11.393l5.744-5.685-5.744-5.708z"/></svg>
+          PlayStation
+        </span>
+        <span class="platform-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4.102 5.011C2.932 5.004 2 5.93 2 7.098v9.804C2 18.065 2.936 19 4.102 19h15.797C21.064 19 22 18.065 22 16.902V7.098C22 5.934 21.064 5 19.899 5L4.102 5.011zm7.926 2.704c1.547 0 2.523.625 2.523.625L13.98 9.4s-.767-.541-1.875-.541c-1.664 0-2.439 1.184-2.439 2.232 0 1.064.691 2.232 2.439 2.232 1.248 0 2.025-.69 2.025-.69v-.623h-1.73v-1.115h3.013v2.29s-1.125 1.277-3.385 1.277c-2.482 0-3.826-1.682-3.826-3.371 0-1.672 1.259-3.377 3.826-3.377z"/></svg>
+          Xbox
+        </span>
+        <span class="platform-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.044-4.526 4.555-4.526 2.514 0 4.557 2.03 4.557 4.526s-2.043 4.526-4.557 4.526a4.476 4.476 0 0 1-.188-.006l-4.07 2.939c.016.12.024.243.024.367 0 1.876-1.537 3.397-3.432 3.397-1.664 0-3.063-1.168-3.37-2.728L.022 14.439C1.313 20.189 6.162 24.461 11.979 24.461c6.628 0 11.997-5.352 11.997-11.97C23.976 5.353 18.607 0 11.979 0z"/></svg>
+          Steam
+        </span>
+        <span class="platform-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.572.29A.75.75 0 0110 1v4.75H5.75A.75.75 0 005 6.5v11A.75.75 0 005.75 18H10v4a.75.75 0 001.298.509l8-9a.75.75 0 00-.048-1.02l-8-8a.75.75 0 00-.678-.199z"/></svg>
+          Nintendo Switch
+        </span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <div class="footer-logo-text">STREET FIGHTER 6</div>
+          <p>史上最もアクセスしやすい格闘ゲームが、ここに。新しいステージへ踏み出そう。</p>
+          <a
+            href="https://www.streetfighter.com/6/en-us/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-official-link"
+          >
+            公式サイトへ →
+          </a>
+        </div>
+
+        <div>
+          <div class="footer-nav-title">コンテンツ</div>
+          <nav class="footer-nav-links" aria-label="フッターナビ">
+            <a href="#modern-controls">モダン操作とは</a>
+            <a href="#control-comparison">操作タイプの比較</a>
+            <a href="#characters">人気キャラクター</a>
+            <a href="#testimonials">プレイヤーの声</a>
+            <a href="#pricing">プランと価格</a>
+          </nav>
+        </div>
+
+        <div>
+          <div class="footer-nav-title">公式リンク</div>
+          <nav class="footer-nav-links" aria-label="公式リンク">
+            <a href="https://www.streetfighter.com/6/en-us/" target="_blank" rel="noopener noreferrer">公式サイト</a>
+            <a href="https://www.streetfighter.com/6/en-us/character" target="_blank" rel="noopener noreferrer">キャラクター一覧</a>
+            <a href="https://www.streetfighter.com/6/en-us/product" target="_blank" rel="noopener noreferrer">ダウンロード・購入</a>
+          </nav>
+        </div>
+
+        <div>
+          <div class="footer-nav-title">SNS</div>
+          <div class="footer-social">
+            <a href="https://twitter.com/StreetFighter" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter/X">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@StreetFighter" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/streetfightergame/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://www.twitch.tv/StreetFighter" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitch">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © CAPCOM CO., LTD. ALL RIGHTS RESERVED.<br />
+          STREET FIGHTER and related marks are trademarks of Capcom Co., Ltd.
+        </div>
+        <div class="footer-disclaimer">
+          ※このページはファンメイドの紹介ページです。Capcom Co., Ltd. とは直接の関係はありません。
+          価格・内容は変更される場合があります。最新情報は公式サイトをご確認ください。
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ==========================================
+       VIDEO MODAL
+       ========================================== -->
+  <div id="video-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="動画プレイヤー">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="動画を閉じる">
+        ✕ <span style="font-size:1rem; font-family:var(--font-heading); letter-spacing:0.1em;">CLOSE</span>
+      </button>
+      <div id="modal-iframe-wrap" class="modal-video-wrap"></div>
+    </div>
+  </div>
+
+
+  <!-- JS -->
+  <script defer src="js/tabs.js"></script>
+  <script defer src="js/modal.js"></script>
+  <script defer src="js/main.js"></script>
+
+</body>
+</html>
